@@ -20,7 +20,7 @@ def help_cmd(message):
 def on_sticker(message):
     file_id=message.sticker.file_id
     print(file_id)
-    bot.send_message(message.chat.id,"Крутой сткире, но у меня есть и по круче, забери его обратно:")
+    bot.send_message(message.chat.id,"Крутой стикире, но у меня есть и по круче, забери его обратно:")
     bot.send_sticker(message.chat.id, file_id)
     
 @bot.message_handler()
